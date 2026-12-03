@@ -43,8 +43,12 @@
     }
     const raw = String(input.duration ?? '').trim();
     const minutes = Number(raw);
-    if (!WHOLE_NUMBER.test(raw) || minutes < 1 || minutes > MAX_DURATION) {
+    if (!WHOLE_NUMBER.test(raw) || minutes < 1) {
       return { reason: 'INVALID_DURATION', message: 'Duration must be a whole number of minutes from 1 to 120.' };
+    }
+    if (minutes > MAX_DURATION) {
+      return { reason: 'INVALID_DURATION',
+        message: `Duration is too long: you requested ${minutes} minutes, the maximum is ${MAX_DURATION}. Choose a shorter time.` };
     }
     return null;
   }
