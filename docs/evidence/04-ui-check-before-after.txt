@@ -1,0 +1,19 @@
+Local UI check in Google Chrome, clock fixed at 2026-11-26 15:00
+
+BEFORE (70f41f3)
+0 min     | Input error | Duration must be a whole number of minutes from 1 to 120. | available=false reason=INVALID_DURATION
+120 min   | Available | Available: the room is free for the selected interval. | available=true reason=OK
+overlap   | Unavailable | Unavailable: overlaps existing booking BK-1 (09:00-10:30). | available=false reason=OVERLAP
+blocked   | Unavailable | Unavailable: the room is blocked (e.g. maintenance). | available=false reason=ROOM_BLOCKED
+adjacent  | Available | Available: the room is free for the selected interval. | available=true reason=OK
+121 min   | Input error | Duration must be a whole number of minutes from 1 to 120. | available=false reason=INVALID_DURATION
+bookings  | unchanged
+
+AFTER (c1aba6e)
+0 min     | Input error | Duration must be a whole number of minutes from 1 to 120. | available=false reason=INVALID_DURATION
+120 min   | Available | Available: the room is free for the selected interval. | available=true reason=OK
+overlap   | Unavailable | Unavailable: overlaps existing booking BK-1 (09:00-10:30). | available=false reason=OVERLAP
+blocked   | Unavailable | Unavailable: the room is blocked (e.g. maintenance). | available=false reason=ROOM_BLOCKED
+adjacent  | Available | Available: the room is free for the selected interval. | available=true reason=OK
+121 min   | Input error | Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time. | available=false reason=INVALID_DURATION
+bookings  | unchanged

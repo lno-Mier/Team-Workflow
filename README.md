@@ -9,7 +9,7 @@ team cycle: issue -> branch -> commit -> pull request -> review -> merge.
 | Student | Role |
 |---|---|
 | Murat Mansur Nurbolatovich | Author of the change |
-| Turugeldiyev Alikan Serikuly | Independent reviewer |
+| Turugeldiyev Alikhan Serikuly | Independent reviewer |
 
 ## Setup
 

@@ -1,0 +1,6 @@
+*   bf53d90 Merge pull request #3 from lno-Mier/fix/duration-feedback
+|\  
+| * c1aba6e Add a regression test for the 121-minute message
+| * 535adf4 Explain the 120-minute limit when a request is too long
+|/  
+* 70f41f3 Baseline: import Smart Campus Room Availability Checker from Practice #12
