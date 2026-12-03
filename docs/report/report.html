@@ -18,7 +18,7 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><th style="width:38mm">Class time</th><td>Thursday, 13:00-16:00</td></tr>
 <tr><th>Report date</th><td>3 December 2026</td></tr>
 <tr><th>Repository</th><td><a href="https://github.com/lno-Mier/Team-Workflow">github.com/lno-Mier/Team-Workflow</a> (public)</td></tr>
-<tr><th>Live demo</th><td><a href="https://lno-mier.github.io/Team-Workflow/">lno-mier.github.io/Team-Workflow</a> (shows the merged <code>main</code>)</td></tr>
+<tr><th>Live demo</th><td><a href="https://lno-mier.github.io/Team-Workflow/">lno-mier.github.io/Team-Workflow</a> (shows the merged <code>main</code>, checked in <code>09-live-demo-check.txt</code>)</td></tr>
 <tr><th>AI tool</th><td>Claude Code, model Claude Opus 5.5 (<code>claude-opus-5-5</code>). It prepared the code change, tests, issue and PR texts, author replies, AI review and this report.</td></tr>
 </table>
 <table>
@@ -91,7 +91,7 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <p>Claude reviewed the PR diff in read-only mode from three perspectives. It also wrote the change, so this is not an independent review and does not replace the teammate review. Each finding was checked against the code or a local run.</p>
 <table>
 <tr><th>Perspective</th><th>Finding</th><th>File and line</th><th>Severity</th><th>Status</th></tr>
-<tr><td>Security</td><td>Repeating user input in the message could run a script</td><td><code>rules.js:46,49-51</code></td><td>High if true</td><td>Unsupported: only 1-4 digits reach the message</td></tr>
+<tr><td>Security</td><td>Repeating user input in the message could run a script</td><td><code>rules.js:46,49-51</code></td><td>High if true</td><td>Unsupported: only 1-4 digits reach the message, and <code>index.html:99</code> writes it with <code>textContent</code></td></tr>
 <tr><td>Security</td><td>New secret, dependency or permission</td><td>Whole diff</td><td>High if true</td><td>Unsupported: none added</td></tr>
 <tr><td>Performance</td><td>The extra condition slows down the check</td><td><code>rules.js:49</code></td><td>Low</td><td>Unsupported: 0.87 microseconds per check</td></tr>
 <tr><td>Tests</td><td>10000 minutes or more still gets the old message</td><td><code>rules.js:10</code></td><td>Low</td><td>Confirmed, tracked in issue #4</td></tr>
@@ -118,7 +118,6 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <h2>8. GitHub screenshots</h2>
 <figure><img src="../evidence/github-issues-final.png"><figcaption>Issue list after the merge: #1 and #2 closed, follow-up #4 open</figcaption></figure>
 <figure><img src="../evidence/github-actions-final.png"><figcaption>Automated tests passed on the baseline, on PR #3 and after the merge</figcaption></figure>
-<figure><img src="../evidence/live-demo-121.png"><figcaption>Live demo after the merge</figcaption></figure>
 <figure><img src="../evidence/github-issue-1.png"><figcaption>Issue #1</figcaption></figure>
 <figure><img src="../evidence/github-issue-2.png"><figcaption>Issue #2</figcaption></figure>
 <figure><img src="../evidence/github-pr-3.png"><figcaption>PR #3 description</figcaption></figure>

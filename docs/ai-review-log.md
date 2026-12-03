@@ -10,7 +10,7 @@ Each finding was checked against the code or a local run. "Confirmed" means the 
 
 | # | Perspective | Finding | Evidence | Severity | Status |
 |---|---|---|---|---|---|
-| 1 | Security | The new message repeats user input, so markup in the duration field could run as a script. | `code-based/rules.js:46,49-51`: only 1-4 digits reach the new message. `index.html` writes it with `textContent`. Two markup inputs got the generic message. | High if true | Unsupported |
+| 1 | Security | The new message repeats user input, so markup in the duration field could run as a script. | `code-based/rules.js:46,49-51`: only 1-4 digits reach the new message. `code-based/index.html:99` writes it with `textContent`. Two markup inputs got the generic message. | High if true | Unsupported |
 | 2 | Security | The change adds a secret, a dependency or a permission. | The diff has none of them. | High if true | Unsupported |
 | 3 | Performance | The extra condition slows down the check. | `code-based/rules.js:49`: one number comparison. 1,000,000 checks averaged 0.87 microseconds each. | Low | Unsupported |
 | 4 | Tests | A duration of 10000 or more still gets the generic message. | `code-based/rules.js:10` accepts at most four digits. Run: 9999 gets the new message, 10000 gets the old one. | Low | Confirmed, tracked in #4 |
