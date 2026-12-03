@@ -4,7 +4,7 @@
 - **Reviewer:** Claude Code, model Claude Opus 5.5 (`claude-opus-5-5`)
 - **Mode:** read-only. The review changed no code.
 - **Roles:** one assistant took three perspectives in turn: security, performance, tests.
-- **Limit:** the same assistant also wrote the change, so this is not an independent review. It does not replace the human review.
+- **Limit:** the same assistant also wrote the change, so this is not an independent review. It does not replace a human review.
 
 Each finding was checked against the code or a local run. "Confirmed" means the check reproduced it, "unsupported" means the check contradicted it, and "unverified" means it was not checked.
 
@@ -20,4 +20,4 @@ Each finding was checked against the code or a local run. "Confirmed" means the 
 
 Verification output: [evidence/05-ai-review-verification.txt](evidence/05-ai-review-verification.txt).
 
-**Result:** no finding blocks the merge. The teammate review also raised finding 4, and it is now tracked in issue #4.
+**Result:** no finding blocks the merge. The review submitted on PR #3, which an AI assistant drafted, also raised finding 4. It is now tracked in issue #4.
