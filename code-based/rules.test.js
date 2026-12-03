@@ -56,3 +56,11 @@ test('extra: empty / non-numeric / fractional input -> understandable error', ()
   assert.equal(check('2026-12-01T13:30', '1.5').reason, 'INVALID_DURATION');
   assert.match(check('2026-12-01T13:30', '1.5').message, /whole number of minutes/);
 });
+test('regression #2: 121 minutes -> message names the requested duration and the limit', () => {
+  assert.deepEqual(check('2026-12-01T13:30', 121), {
+    available: false, valid: false, reason: 'INVALID_DURATION',
+    message: 'Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time.' });
+  assert.equal(check('2026-12-01T13:30', 0).message, 'Duration must be a whole number of minutes from 1 to 120.');
+  assert.equal(check('2026-12-01T13:00', 120).reason, 'OK');
+  assert.equal(JSON.stringify(BOOKINGS), snapshot);
+});
