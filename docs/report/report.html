@@ -18,17 +18,17 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><th style="width:38mm">Class time</th><td>Thursday, 13:00-16:00</td></tr>
 <tr><th>Report date</th><td>3 December 2026</td></tr>
 <tr><th>Repository</th><td><a href="https://github.com/lno-Mier/Team-Workflow">github.com/lno-Mier/Team-Workflow</a> (public)</td></tr>
-<tr><th>Live demo</th><td><a href="https://lno-mier.github.io/Team-Workflow/">lno-mier.github.io/Team-Workflow</a> (shows <code>main</code>, so the new message appears after the merge)</td></tr>
-<tr><th>AI tool</th><td>Claude Code, model Claude Opus 5.5 (<code>claude-opus-5-5</code>). It prepared the code change, tests, issue and PR texts, AI review and this report.</td></tr>
+<tr><th>Live demo</th><td><a href="https://lno-mier.github.io/Team-Workflow/">lno-mier.github.io/Team-Workflow</a> (shows the merged <code>main</code>)</td></tr>
+<tr><th>AI tool</th><td>Claude Code, model Claude Opus 5.5 (<code>claude-opus-5-5</code>). It prepared the code change, tests, issue and PR texts, author replies, AI review and this report.</td></tr>
 </table>
 <table>
 <tr><th>Group member</th><th>Role</th><th>Links</th></tr>
 <tr><td>Murat Mansur Nurbolatovich, 24B031905<br>GitHub: lno-Mier</td><td>Author of the change</td><td><a href="https://github.com/lno-Mier/Team-Workflow/pull/3">PR #3</a>, commits <a href="https://github.com/lno-Mier/Team-Workflow/commit/535adf4">535adf4</a>, <a href="https://github.com/lno-Mier/Team-Workflow/commit/c1aba6e">c1aba6e</a></td></tr>
-<tr><td>Turugeldiyev Alikan Serikuly<br>GitHub: crapxxi</td><td>Independent reviewer</td><td class="pending">Review requested, not submitted yet</td></tr>
+<tr><td>Turugeldiyev Alikan Serikuly<br>GitHub: crapxxi</td><td>Independent reviewer</td><td><a href="https://github.com/lno-Mier/Team-Workflow/pull/3#pullrequestreview-6169816152">Review of PR #3: approved</a></td></tr>
 </table>
 
 <h2>1. Status</h2>
-<p><b>Merge decision: NO MERGE yet.</b> The change is ready and all tests pass, but the human review gate is still open.</p>
+<p><b>Merge decision: MERGED.</b> crapxxi approved PR #3, all tests passed and both review conversations were resolved before the merge.</p>
 <table>
 <tr><th>Task</th><th>Status</th><th>Evidence</th></tr>
 <tr><td>01 Repository</td><td>Done</td><td>Baseline commit <code>70f41f3</code>, README, .gitignore</td></tr>
@@ -36,19 +36,19 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><td>03 Branch</td><td>Done</td><td><code>fix/duration-feedback</code></td></tr>
 <tr><td>04 Tests</td><td>Done</td><td>Section 3</td></tr>
 <tr><td>05 Pull request</td><td>Done</td><td>PR #3, review requested from crapxxi</td></tr>
-<tr><td>06 Human review</td><td class="pending">Pending</td><td>Needs at least two comments, the author's responses and a decision</td></tr>
-<tr><td>07 AI review</td><td>Done</td><td>Section 4</td></tr>
-<tr><td>08 Background-agent task</td><td>Done (designed, not run)</td><td>Section 5</td></tr>
-<tr><td>09 Merge</td><td class="pending">Pending</td><td>Blocked by task 06</td></tr>
+<tr><td>06 Human review</td><td>Done</td><td>Two comments, two author replies, decision: approved (Section 4)</td></tr>
+<tr><td>07 AI review</td><td>Done</td><td>Section 5</td></tr>
+<tr><td>08 Background-agent task</td><td>Done (designed, not run)</td><td>Section 6</td></tr>
+<tr><td>09 Merge</td><td>Done</td><td>Merge commit <code>bf53d90</code>, issues #1 and #2 closed</td></tr>
 </table>
 
 <h2 style="break-before:page;margin-top:0">2. Evidence matrix</h2>
 <table>
 <tr><th>Issue</th><th>Owner</th><th>Branch</th><th>Commit</th><th>PR</th><th>Reviewer</th><th>Test result</th></tr>
-<tr><td><a href="https://github.com/lno-Mier/Team-Workflow/issues/1">#1</a> Improve feedback for invalid duration &gt; 120</td><td>lno-Mier</td><td rowspan="2"><code>fix/duration-feedback</code></td><td><code>535adf4</code></td><td rowspan="2"><a href="https://github.com/lno-Mier/Team-Workflow/pull/3">#3</a></td><td rowspan="2">crapxxi (pending)</td><td rowspan="2">11 passed, 0 failed, locally and in GitHub Actions</td></tr>
+<tr><td><a href="https://github.com/lno-Mier/Team-Workflow/issues/1">#1</a> Improve feedback for invalid duration &gt; 120</td><td>lno-Mier</td><td rowspan="2"><code>fix/duration-feedback</code></td><td><code>535adf4</code></td><td rowspan="2"><a href="https://github.com/lno-Mier/Team-Workflow/pull/3">#3</a></td><td rowspan="2">crapxxi (approved)</td><td rowspan="2">11 passed, 0 failed, locally and in GitHub Actions</td></tr>
 <tr><td><a href="https://github.com/lno-Mier/Team-Workflow/issues/2">#2</a> Add a regression test for 121 minutes</td><td>lno-Mier</td><td><code>c1aba6e</code></td></tr>
 </table>
-<p>Baseline commit: <code>70f41f3</code>. Final merge commit: <span class="pending">pending</span>.</p>
+<p>Baseline commit: <code>70f41f3</code>. Final merge commit: <a href="https://github.com/lno-Mier/Team-Workflow/commit/bf53d90"><code>bf53d90</code></a>. Merge status: merged on 3 December 2026.</p>
 
 <h3>Acceptance criteria</h3>
 <p><b>Issue #1:</b> a 121-minute request shows the requested duration and the 120-minute limit. The decision and reason code do not change. 120 minutes is still accepted, and other invalid values keep their message. Booking logic and data do not change.</p>
@@ -61,6 +61,7 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><td>Baseline <code>70f41f3</code></td><td>All pass</td><td>10 passed, 0 failed</td></tr>
 <tr><td>New test on the baseline code</td><td>The new test fails</td><td>10 passed, 1 failed</td></tr>
 <tr><td>Feature branch <code>c1aba6e</code></td><td>All pass</td><td>11 passed, 0 failed</td></tr>
+<tr><td><code>main</code> after the merge, <code>bf53d90</code></td><td>All pass</td><td>11 passed, 0 failed</td></tr>
 </table>
 <table>
 <tr><th>Case</th><th>Expected</th><th>Observed on the page</th></tr>
@@ -76,20 +77,30 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <figure><img src="../evidence/before-121.png"><figcaption>Before: generic message for 121 minutes</figcaption></figure>
 <figure><img src="../evidence/after-121.png"><figcaption>After: the message names the limit</figcaption></figure></div>
 
-<h2>4. AI review log</h2>
-<p>Claude reviewed the PR diff in read-only mode from three perspectives. It also wrote the change, so this is not an independent review and does not replace the human one. Each finding was checked against the code or a local run.</p>
+<h2>4. Teammate review</h2>
+<p>Reviewer: crapxxi. Reviewed commit: <code>c1aba6e</code>. Decision: <b>approved</b>, because the change meets issues #1 and #2 and leaves booking logic and data untouched.</p>
+<table>
+<tr><th>File and line</th><th>Reviewer comment</th><th>Author response</th></tr>
+<tr><td><code>rules.js:49</code></td><td>10000 minutes or more still gets the generic message. Should a follow-up issue cover it?</td><td>Agreed. Opened <a href="https://github.com/lno-Mier/Team-Workflow/issues/4">issue #4</a> to keep this PR small.</td></tr>
+<tr><td><code>rules.test.js:62</code></td><td>Comparing the whole message fails on any wording change. The "1 to 120" text can also drift from <code>MAX_DURATION</code>.</td><td>Kept the exact match, because issue #2 asks for it. Added the drift problem to issue #4.</td></tr>
+</table>
+<p>Neither comment blocked the merge, so the approved commit was merged without changes.</p>
+<figure><img src="../evidence/github-pr-3-review.png"><figcaption>Review conversation and merge of PR #3</figcaption></figure>
+
+<h2>5. AI review log</h2>
+<p>Claude reviewed the PR diff in read-only mode from three perspectives. It also wrote the change, so this is not an independent review and does not replace the teammate review. Each finding was checked against the code or a local run.</p>
 <table>
 <tr><th>Perspective</th><th>Finding</th><th>File and line</th><th>Severity</th><th>Status</th></tr>
 <tr><td>Security</td><td>Repeating user input in the message could run a script</td><td><code>rules.js:46,49-51</code></td><td>High if true</td><td>Unsupported: only 1-4 digits reach the message</td></tr>
 <tr><td>Security</td><td>New secret, dependency or permission</td><td>Whole diff</td><td>High if true</td><td>Unsupported: none added</td></tr>
 <tr><td>Performance</td><td>The extra condition slows down the check</td><td><code>rules.js:49</code></td><td>Low</td><td>Unsupported: 0.87 microseconds per check</td></tr>
-<tr><td>Tests</td><td>10000 minutes or more still gets the old message</td><td><code>rules.js:10</code></td><td>Low</td><td>Confirmed, listed as a known limit</td></tr>
+<tr><td>Tests</td><td>10000 minutes or more still gets the old message</td><td><code>rules.js:10</code></td><td>Low</td><td>Confirmed, tracked in issue #4</td></tr>
 <tr><td>Tests</td><td>Any wording change breaks the new test</td><td><code>rules.test.js:60-62</code></td><td>Low</td><td>Confirmed, accepted by design</td></tr>
 <tr><td>Tests</td><td>No automated test covers the page itself</td><td><code>package.json</code> test script</td><td>Low</td><td>Confirmed</td></tr>
 <tr><td>Tests</td><td>Screen readers may not announce the message well</td><td><code>rules.js:51</code></td><td>Low</td><td>Unverified</td></tr>
 </table>
 
-<h2 style="break-before:page;margin-top:0">5. Background-agent safeguards plan</h2>
+<h2 style="break-before:page;margin-top:0">6. Background-agent safeguards plan</h2>
 <p>The task for Issue #2 was designed but not run. The full prompt is in <a href="https://github.com/lno-Mier/Team-Workflow/blob/docs/practice13-evidence/docs/background-agent-task.md">background-agent-task.md</a>.</p>
 <table>
 <tr><th style="width:38mm">Allowed</th><td>Read the repository, edit only <code>code-based/rules.test.js</code>, run <code>npm test</code>, push one agent branch</td></tr>
@@ -100,14 +111,15 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><th>Rollback</th><td>Before merge: close the PR and delete the branch. After merge: revert through a new reviewed PR.</td></tr>
 </table>
 
-<h2>6. Reflection</h2>
+<h2>7. Reflection</h2>
 <p>The issue set the scope before any code changed, so the diff stayed at two files. Running the new test on the old code first showed that it detects the problem. The existing 121-minute test checked only the reason code and would have missed a wrong message. The AI review found that very large values still get the old message, and the PR now tells the reviewer about it.</p>
-<p class="pending">Pending: what the human review prevented or improved.</p>
+<p>The teammate review turned a known limit into a tracked task (issue #4) and found that the "1 to 120" text can drift from the real limit. The AI review had missed the second point. The review gate also kept the change out of <code>main</code> until someone other than the author had approved it.</p>
 
-<h2>7. GitHub screenshots</h2>
-<figure><img src="../evidence/github-issues.png"><figcaption>Issue list with owners, labels and linked PR</figcaption></figure>
-<figure><img src="../evidence/github-actions.png"><figcaption>Automated tests passed on the baseline and on PR #3</figcaption></figure>
+<h2>8. GitHub screenshots</h2>
+<figure><img src="../evidence/github-issues-final.png"><figcaption>Issue list after the merge: #1 and #2 closed, follow-up #4 open</figcaption></figure>
+<figure><img src="../evidence/github-actions-final.png"><figcaption>Automated tests passed on the baseline, on PR #3 and after the merge</figcaption></figure>
+<figure><img src="../evidence/live-demo-121.png"><figcaption>Live demo after the merge</figcaption></figure>
 <figure><img src="../evidence/github-issue-1.png"><figcaption>Issue #1</figcaption></figure>
 <figure><img src="../evidence/github-issue-2.png"><figcaption>Issue #2</figcaption></figure>
-<figure><img src="../evidence/github-pr-3.png"><figcaption>PR #3 before the human review</figcaption></figure>
+<figure><img src="../evidence/github-pr-3.png"><figcaption>PR #3 description</figcaption></figure>
 </body></html>
