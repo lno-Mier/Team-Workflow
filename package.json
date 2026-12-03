@@ -1,0 +1,10 @@
+{
+  "name": "smart-campus-team-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice #13 - Team workflow on the Smart Campus Room Availability Checker",
+  "scripts": {
+    "test": "node --test code-based/rules.test.js"
+  },
+  "license": "MIT"
+}

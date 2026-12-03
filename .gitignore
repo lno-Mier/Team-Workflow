@@ -1,0 +1,18 @@
+# dependencies and generated files
+node_modules/
+coverage/
+*.log
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# editor, OS and Office temporary files
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+~$*
