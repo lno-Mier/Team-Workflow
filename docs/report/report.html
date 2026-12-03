@@ -87,7 +87,7 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <p>Neither comment blocked the merge, so the approved commit was merged without changes.</p>
 <figure><img src="../evidence/github-pr-3-review.png"><figcaption>Review conversation and merge of PR #3</figcaption></figure>
 
-<h2>5. AI review log</h2>
+<h2 style="break-before:page;margin-top:0">5. AI review log</h2>
 <p>Claude reviewed the PR diff in read-only mode from three perspectives. It also wrote the change, so this is not an independent review and does not replace the teammate review. Each finding was checked against the code or a local run.</p>
 <table>
 <tr><th>Perspective</th><th>Finding</th><th>File and line</th><th>Severity</th><th>Status</th></tr>
@@ -100,7 +100,7 @@ figcaption{font-size:9pt;color:#52606d;margin-top:1mm}.two{display:grid;grid-tem
 <tr><td>Tests</td><td>Screen readers may not announce the message well</td><td><code>rules.js:51</code></td><td>Low</td><td>Unverified</td></tr>
 </table>
 
-<h2 style="break-before:page;margin-top:0">6. Background-agent safeguards plan</h2>
+<h2>6. Background-agent safeguards plan</h2>
 <p>The task for Issue #2 was designed but not run. The full prompt is in <a href="https://github.com/lno-Mier/Team-Workflow/blob/docs/practice13-evidence/docs/background-agent-task.md">background-agent-task.md</a>.</p>
 <table>
 <tr><th style="width:38mm">Allowed</th><td>Read the repository, edit only <code>code-based/rules.test.js</code>, run <code>npm test</code>, push one agent branch</td></tr>
