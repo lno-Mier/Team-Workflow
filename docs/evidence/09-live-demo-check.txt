@@ -1,0 +1,6 @@
+Live demo check, 2026-12-03T12:59Z
+Address:          https://lno-mier.github.io/Team-Workflow/code-based/?now=2026-11-26T15:00
+Message (121 min): Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time.
+SHA-256 of code-based/rules.js
+  live site:      575eb25d036faf9da7423e7119b7f110cead5638f016f763b699dacd103e205e
+  main bf53d90:   575eb25d036faf9da7423e7119b7f110cead5638f016f763b699dacd103e205e

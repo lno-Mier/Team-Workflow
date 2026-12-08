@@ -1,0 +1,10 @@
+Security: markup in the duration field
+  "121<img src=x onerror=alert(1)>" -> Duration must be a whole number of minutes from 1 to 120.
+  "<b>121</b>" -> Duration must be a whole number of minutes from 1 to 120.
+  innerHTML assignments in index.html: 0
+Tests: values above the limit
+  121 -> Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time.
+  9999 -> Duration is too long: you requested 9999 minutes, the maximum is 120. Choose a shorter time.
+  10000 -> Duration must be a whole number of minutes from 1 to 120.
+Performance: 1,000,000 checks of a 121-minute request
+  average per check: 0.87 microseconds

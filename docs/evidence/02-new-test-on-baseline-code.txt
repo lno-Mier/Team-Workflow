@@ -1,0 +1,54 @@
+$ npm test   (new test, baseline rules.js)
+
+> smart-campus-team-workflow@1.0.0 test
+> node --test code-based/rules.test.js
+
+✔ T1 valid free interval -> Available (1.0485ms)
+✔ T2 overlap with existing booking -> Unavailable (0.1571ms)
+✔ T3 blocked room -> Unavailable (0.0746ms)
+✔ T4 duration = 0 -> validation error (0.0634ms)
+✔ T5 duration = 121 -> validation error (0.5954ms)
+✔ T6 past start time -> validation error (0.1226ms)
+✔ T7 adjacent non-overlapping interval -> Available (0.0921ms)
+✔ T8 booking data unchanged after checks (0.1094ms)
+✔ extra: duration 120 boundary accepted, 1 accepted (0.1004ms)
+✔ extra: empty / non-numeric / fractional input -> understandable error (0.197ms)
+✖ regression #2: 121 minutes -> message names the requested duration and the limit (0.845ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 10
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 65.9329
+
+✖ failing tests:
+
+test at code-based\rules.test.js:59:1
+✖ regression #2: 121 minutes -> message names the requested duration and the limit (0.845ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      available: false,
+  +   message: 'Duration must be a whole number of minutes from 1 to 120.',
+  -   message: 'Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time.',
+      reason: 'INVALID_DURATION',
+      valid: false
+    }
+  
+      at TestContext.<anonymous> (code-based\rules.test.js:60:10)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { available: false, valid: false, reason: 'INVALID_DURATION', message: 'Duration must be a whole number of minutes from 1 to 120.' },
+    expected: { available: false, valid: false, reason: 'INVALID_DURATION', message: 'Duration is too long: you requested 121 minutes, the maximum is 120. Choose a shorter time.' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
